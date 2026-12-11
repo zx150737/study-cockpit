@@ -80,7 +80,7 @@ add_header X-Frame-Options             "DENY" always;
 add_header Referrer-Policy             "no-referrer" always;
 add_header Cross-Origin-Opener-Policy  "same-origin" always;
 add_header Cross-Origin-Resource-Policy "same-origin" always;
-add_header Permissions-Policy          "camera=(), microphone=(), geolocation=(), payment=(), usb=()" always;
+add_header Permissions-Policy          "camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()" always;
 add_header Content-Security-Policy     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'none'" always;
 
 location ^~ /.well-known/ { try_files $uri =404; }
